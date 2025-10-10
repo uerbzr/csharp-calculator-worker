@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-workshop.worker-a78fb23c-9c69-4ce0-a01d-a3235ee65401</UserSecretsId>
+    <AssemblyName>CalculatorWorker</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\workshop.builders\workshop.builders.csproj" />
+    <ProjectReference Include="..\workshop.calculator\workshop.calculator.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  servicebus-emulator:
+    image: mcr.microsoft.com/azure-messaging/servicebus-emulator:latest
+    ports:
+      - "5672:5672"     # AMQP
+      - "9354:9354"     # Management
+    container_name: servicebus-emulator
